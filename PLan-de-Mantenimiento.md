@@ -46,6 +46,7 @@ Adaptación del sistema a cambios en el entorno o requisitos.
 | SpotBugs | 4.8.3.1 | Detección de bugs potenciales | `mvn spotbugs:spotbugs` |
 | JaCoCo | 0.8.12 | Cobertura de tests | `mvn test` |
 | SonarQube | 10.4.1 | Análisis de calidad global | `mvn sonar:sonar` |
+| Surefire | 3.2.2 | Informe HTML de resultados de tests | `mvn site:site` |
 
 ## 4. Resultados del Análisis
 
@@ -63,6 +64,14 @@ Adaptación del sistema a cambios en el entorno o requisitos.
 - **Issues restantes:** Corresponden a complejidad ciclomática alta en 
 controladores, pendientes de refactorizar
 
+### Surefire + JaCoCo (06/05/2026)
+- **Tests ejecutados:** 45
+- **Fallos:** 0
+- **Errores:** 0
+- **Tasa de éxito:** 100%
+- **Clases analizadas:** 38
+- **Informe generado en:** `target/site/index.html`
+
 ## 5. Proceso de Ejecución del Plan
 
 Para ejecutar el análisis completo de mantenimiento:
@@ -77,10 +86,21 @@ Esto ejecuta en orden:
 3. Análisis PMD
 4. Análisis SpotBugs
 
-Los informes quedan en `target/` para su revisión.
+Para generar el sitio completo con todos los informes en HTML:
+
+```bash
+mvn site:site
+```
+
+Los informes quedan accesibles en `target/site/index.html` e incluyen:
+- Surefire Report — resultados detallados de los tests
+- JaCoCo — cobertura de código por clase y método
+- PMD — violaciones de estilo detectadas
+- SpotBugs — bugs potenciales detectados
 
 ## 6. Periodicidad
 
 - **En cada commit** — los tests se ejecutan automáticamente
 - **En cada entrega** — se ejecuta el análisis completo con SonarQube
+- **En cada entrega** — se genera el site con `mvn site:site` para evidencia de los informes
 - **Mensualmente** — revisión de dependencias y actualización si procede
