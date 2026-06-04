@@ -13,7 +13,7 @@ El plan abarca todos los componentes del proyecto que estén sujetos a control d
 - Código fuente del backend (API REST en Spring Boot).  
 - Código fuente del frontend (interfaz web React).  
 - Archivos de configuración del entorno (por ejemplo, `application.properties`, `.env`, `package.json`).  
-- Base de datos H2 y su esquema (`schema.sql`).  
+- Base de datos H2 y su esquema (`schema.sql`). Se ha dejado de usar la base de datos H2 y se ha pasado a utilizar una Base de Datos PostgreSQL en un servidor AWS 
 - Documentación técnica y funcional (manuales, diagramas UML, plan de pruebas, etc.).  
 - Ficheros de despliegue y dependencias de compilación (Maven y npm).
 
@@ -57,7 +57,7 @@ Se aplicará la gestión de configuración a todos los elementos que cumplan al 
 Los principales **elementos de configuración identificados** son:
 - Código fuente (`/backend/src/main/java`, `/frontend/src`)  
 - Ficheros de configuración (`application.properties`, `.env`, `pom.xml`, `package.json`)  
-- Archivos de documentación (`/docs`, `/README.md`)  
+- La documentación presente en la sección wiki de Github 
 - Scripts de base de datos (`schema.sql`, `data.sql`)
 
 ---
