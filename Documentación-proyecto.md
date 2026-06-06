@@ -91,9 +91,56 @@ Desarrollar un sistema similar a Airbnb con el que particulares puedan dar de al
 * **Inquilino**: usuario que puede buscar alojamientos, realizar reservas y efectuar pagos dentro de la plataforma
 * Cabe recalcar que un usuario puede cambiar de rol, teniendo propiedades dadaas de alta tiene rol de propietario pero puedo cambiar a vista de inquilino para reservar propiedades
 
-##Funcionalidades principales
+## Funcionalidades Principales
+```text
+Funcionalidades Prinicipales
+|
+├── Gestion de Usuarios
+|   |
+│   ├── Registro de Propietarios e Inquilinos
+|   |
+│   └── Autenticacion segura de acceso
+|
+├── Gestion de Propiedades
+|    |
+|    ├── Alta y edición de propiedades por parte de propietarios
+|    |
+|    └── Administración de disponibilidad y detalles del inmueble
+|
+├── Busqueda de inmuebles
+|    |
+|    ├── Filtros avanzados
+|    |    |
+|    |    ├── Reserva inmediata
+|    |    |
+|    |    ├── Comodidades especificas
+|    |    |
+|    |    └── Politicas de cancelacion
+|    |
+|    └── Resultados dinámicos y actualizados
+|
+├── Reserva y pagos
+|    |
+|    ├── Reserva inmediata o mediante solicitud
+|    |
+|    ├── Procesamiento de pagos electrónicos
+|    |
+|    └── Confirmación y notificación de estado de reserva
+|
+├── Lista de Deseos
+|    |
+|    ├── Creacion por parte del usuario
+|    |
+|    └── Almacenamiento de alojamientos favoritos
+|
+└── Notificaciones automáticas
+     |
+     ├── Confirmación de reservas
+     |
+     └── Rechazo o cancelación de solicitudes
+```
 
-##Tecnologia usada
+## Tecnologia usada
 Para este proyecto usaremos como base de datos H2, (se ha cambiado a postgreSQL en servidor AWS) y java 21 como lenguaje de programación junto con Springboot React y Maven
 
 
