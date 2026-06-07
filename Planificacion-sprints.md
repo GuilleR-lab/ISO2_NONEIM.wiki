@@ -191,13 +191,17 @@ Para el desarrollo del proyecto se emplea una combinación de la metodología Sc
 ---------------------
 
 ## Sprint 12 - Gestion de contraseñas y de sesion
-   - Objetivo: se realiza este sprint para llevar a cabo una mejor gestion de la sesion con cookies y almacenar contraseñas hasheadas
+   - Objetivo: se realiza este sprint para llevar a cabo una mejor gestion de la sesion con cookies y almacenar contraseñas hasheadas. También se lleva a cabo el cambio de BD de H2 a un servidor AWS con PostgreSQL
 
    - Tareas realizadas:
 
       - Almacenar contraseñas hasheadas en lugar de texto plano
 
       - Gestion de la sesion con cookies
+
+      - Migracion de H2 a PostgreSQL
+
+      - Testing controller (estos tests se planificaron en el sprint anterior, pero no se terminaron)
 
 ---------------------
 
